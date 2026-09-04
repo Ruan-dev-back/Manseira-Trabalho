@@ -1,4 +1,4 @@
-#!/usr/bin/env n
+#!/usr/bin/env node
 
 var app = require('../app');
 var http = require('http');
@@ -32,5 +32,5 @@ function onError(error) {
 }
 
 function onListening() {
-  console.log('Shortz-App API rodando em http://localhost:' + port);
+  console.log('EduStream API rodando em http://localhost:' + port);
 }
